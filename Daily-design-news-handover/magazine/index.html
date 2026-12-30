@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Daily design news</title>
+<meta name="claude:search" content="A daily design magazine for the phone: UI and UX, design tools and AI, branding, architecture and interiors. Each issue has an illustrated cover, a lead feature, stories in changing page layouts with a way to use each one at work and a source link, a number, a word and a quick question, then five small practice activities to tick off. Past issues can be reopened. Light pastel look with elegant high-contrast headlines. Also known as a design digest, morning brief or news feed.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#a7b5ec">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Figtree:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap">
+<style>
+:root{--ink:#35324a;--soft:#5f5c76;--line:#dcd8e8;--blue:#4656b0;--g:max(20px,calc((100vw - 1080px)/2));--d:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;--t:Newsreader,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:52px}
+body{color-scheme:light;margin:0;background:#fff;color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,summary,#feature li b,#feature li::before,.text p:first-child::first-letter{font-optical-sizing:none;font-variation-settings:'opsz' 15}
+h1,h2,h3{font-family:var(--d);font-weight:500;line-height:1.04;letter-spacing:-.015em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}a{color:inherit}img{display:block;width:100%}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:#a7b5ec;min-height:min(100svh,900px);display:flex;flex-direction:column;overflow:hidden}
+h1{font-size:min(10.9vw,150px);font-weight:600;line-height:1.12;letter-spacing:-.035em;white-space:nowrap;text-align:center;padding:12px 0 10px}
+.issue{display:flex;justify-content:space-between;align-items:center;margin-inline:var(--g);border-block:1px solid var(--ink);font-weight:600;font-size:15px}
+select{font:600 15px Figtree,system-ui,sans-serif;font-size:16px;min-height:44px;border:0;background:transparent;color:var(--ink);padding:0;text-align:right;max-width:60%}
+option{background:#fff}
+#cover{flex:1;display:flex;flex-direction:column}
+#cover>div{padding:20px var(--g) 14px}
+#cover h2{font-size:clamp(37px,10.6vw,60px)}
+#cover h2 a{text-decoration:none}
+#cover ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+#cover li a{display:block;font:italic 500 19px/1.2 var(--t);text-decoration:none;padding-block:4px}
+#cover img{flex:1;min-height:230px;object-fit:cover;object-position:50% 100%;height:0}
+@media(min-width:760px){#cover{flex-direction:row;align-items:stretch;padding-left:var(--g)}#cover>div{flex:1;padding:40px 24px 40px 0}#cover img{flex:1.25;height:auto;object-position:50% 100%;align-self:flex-end}}
+</style>
+<header id="top"><h1>Daily design news</h1><div class="issue"><span id="no">Loading…</span><select id="day" aria-label="Choose an issue" hidden></select></div><div id="cover"><div id="note"></div></div></header>
+<style>
+nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;padding-inline:var(--g)}
+nav a{flex:none;min-height:46px;display:flex;align-items:center;font:italic 500 18px var(--t);text-decoration:none}
+nav :focus-visible{outline-offset:-4px}
+</style>
+<nav id="nav" aria-label="In this issue" hidden></nav>
+<style>
+#feature{padding:44px var(--g) 52px}
+.stand{font:400 clamp(25px,6.6vw,36px)/1.24 var(--t);letter-spacing:-.01em;max-width:26em}
+.text{font:400 19px/1.55 var(--t);margin-top:26px}
+.text p+p{margin-top:.9em}
+.text p:first-child::first-letter{font:500 78px/.76 var(--d);float:left;padding:7px 10px 0 0;color:#d9775c}
+#feature ol{list-style:none;counter-reset:n;margin:34px 0 0;padding:0}
+#feature li{counter-increment:n;display:grid;grid-template-columns:58px 1fr;padding-block:16px;border-top:1px solid var(--line);font:400 18px/1.45 var(--t)}
+#feature li::before{content:counter(n);font:500 58px/.8 var(--d);color:#8c9be0;grid-row:span 2}
+#feature li b{font:500 25px/1.1 var(--d);margin-bottom:4px}
+.use{font:400 18px/1.48 var(--t);margin-top:14px}
+.use b{font:italic 600 1em var(--t);color:#b0563c}
+.src{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;color:var(--soft);font-size:15px;font-weight:600;text-underline-offset:4px;text-decoration-color:#b9b5cb}
+@media(min-width:760px){#feature{padding-block:72px}.two{display:grid;grid-template-columns:1.1fr 1fr;gap:56px}#feature ol{margin-top:26px}}
+</style>
+<main id="main"></main>
+<style>
+section>h2{font-size:clamp(54px,15.5vw,120px);padding:56px var(--g) 22px;letter-spacing:-.035em;line-height:.92}
+article h3{font-size:clamp(29px,7.8vw,42px);margin-bottom:10px}
+.what{font:400 19px/1.48 var(--t)}
+/* poster: colour field with the picture running off the bottom */
+.po{display:flex;flex-direction:column}
+.po>div{padding:34px var(--g) 22px}
+.po h3{font-size:clamp(35px,9.8vw,56px)}
+.po .src,.po .what{color:var(--ink)}.po .use b{color:inherit}
+/* wide: picture first, text on white */
+.wi>div{padding:22px var(--g) 40px}
+/* pair: small picture beside the headline */
+.pair{padding:14px var(--g) 30px}
+.pr{padding-block:26px;display:grid;grid-template-columns:116px 1fr;gap:4px 16px}
+.pr+.pr{border-top:1px solid var(--line)}
+.pr img{height:136px;object-fit:cover}
+.pr>div{display:contents}
+.pr h3{font-size:clamp(23px,6.2vw,30px);align-self:center;margin:0}
+.pr .what,.pr .use,.pr .src{grid-column:1/-1}
+.pr .what{margin-top:12px}.pr .use{margin-top:8px}
+@media(min-width:760px){
+.po{flex-direction:row;align-items:flex-end}.po>div{flex:1;padding:56px 48px 48px var(--g);align-self:center}.po img{flex:1.15}
+.wi{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;padding:28px var(--g)}.wi>div{padding:0 0 0 48px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding-block:28px 48px}.pr+.pr{border-top:0}.pr{align-content:start}}
+aside{padding:60px var(--g);text-align:center}
+aside>b{font-optical-sizing:none;font-variation-settings:'opsz' 28;display:block;font:500 clamp(130px,42vw,280px)/.82 var(--d);letter-spacing:-.05em}
+aside p{font:400 22px/1.38 var(--t);max-width:25em;margin:22px auto 0}
+aside h2{font-size:clamp(44px,13vw,92px);font-style:italic;overflow-wrap:break-word}
+aside small{display:block;font:italic 500 18px var(--t);margin-bottom:16px}
+summary{list-style:none;cursor:pointer;font:500 clamp(32px,8.6vw,54px)/1.1 var(--d);max-width:17em;margin:auto;text-wrap:balance}
+summary::-webkit-details-marker{display:none}
+summary span{display:table;margin:26px auto 0;font:600 16px/44px Figtree,system-ui,sans-serif;padding:0 22px;border:1.5px solid var(--ink)}
+details[open] summary span{display:none}
+#do{background:#fdf1ec;padding:0 var(--g) 48px;margin-top:0}
+#do>h2{padding-inline:0;font-size:clamp(50px,14.5vw,110px)}
+#cnt{font:italic 500 19px var(--t);margin-bottom:12px}
+#do label{display:grid;grid-template-columns:34px 1fr;gap:14px;padding-block:20px;border-top:1px solid #e6cfc5;cursor:pointer}
+#do h3{font-size:26px;margin-bottom:6px}
+#do label p{font:400 18px/1.45 var(--t)}
+#do small{display:block;font-size:15px;font-weight:600;margin-top:6px}
+#do input{appearance:none;width:32px;height:32px;margin:0;border:1.5px solid #8f8ba8;border-radius:50%;background:#fff;cursor:pointer}
+#do input:checked{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M8 15l5 5L22 10' fill='none' stroke='white' stroke-width='2.6'/%3E%3C/svg%3E") center/100%}
+#do input:checked+div h3{text-decoration:line-through;text-decoration-thickness:1.5px}
+#msg{min-height:1.5em;margin-top:8px}
+@media(min-width:760px){#do .ls{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}}
+footer{padding:44px var(--g) 60px;text-align:center;font:italic 400 21px/1.4 var(--t)}
+footer a{display:inline-flex;min-height:44px;align-items:center;text-underline-offset:4px}
+</style>
+<footer id="end" hidden>That’s the whole issue. The next one arrives by 9 am India time.<br><a href="#top">Back to the cover</a></footer>
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const day=s=>{const[y,m,d]=String(s).split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=(s,o)=>{const d=day(s);return isNaN(d)?'':d.toLocaleDateString('en-IN',o)};
+const local=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+let arts={},artStop=null,eds=[],cur=null,db=null,done={},stop=null,shown='';
+const SOFT=['#a7b5ec','#fbe2a4','#a9dcd9','#fce3d8','#ebe7f7','#fbe1e6'];
+const mix=k=>[...k].reduce((a,c)=>a*7+c.charCodeAt(0),day(cur.date).getDate());
+const svg=k=>{const v=arts[cur.date]&&arts[cur.date][k];if(typeof v==='string'&&v.startsWith('<svg'))return v;
+  const n=mix(k),q=j=>SOFT[(n+j)%6];return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><rect width="400" height="260" fill="${q(0)}"/><circle cx="${120+n%4*50}" cy="150" r="90" fill="${q(1)}"/><path d="M400 260V60L200 260Z" fill="${q(2)}"/></svg>`};
+const ground=k=>(svg(k).match(/<rect[^>]*?fill="(#[0-9a-fA-F]{6})"/)||[])[1]||'#ebe7f7';
+const pic=k=>{const i=el('img');i.alt='';i.dataset.k=k;i.src='data:image/svg+xml,'+encodeURIComponent(svg(k));return i};
+const paint=()=>{document.querySelectorAll('img[data-k]').forEach(i=>i.replaceWith(pic(i.dataset.k)));document.querySelectorAll('[data-g]').forEach(e=>{e.style.background=ground(e.dataset.g)});const m=document.querySelector('meta[name=theme-color]');if(m)m.content=ground('0-0')};
+const rest=(t,box)=>{
+  if(t.use){const u=el('p','use');u.append(el('b','','How to use it. '),t.use);box.append(u)}
+  if(/^https:\/\//.test(t.url||'')){const l=el('a','src',t.source+(t.date?', '+fmt(t.date,{day:'numeric',month:'short'}):''));l.href=t.url;l.target='_blank';l.rel='noopener';box.append(l)}};
+const story=(t,k,c)=>{const a=el('article',c),x=el('div');a.id='p'+k;x.append(el('h3','',t.title),el('p','what',t.what));rest(t,x);if(c==='po'){a.dataset.g=k;a.append(x,pic(k))}else a.append(pic(k),x);return a};
+const count=()=>{const t=(cur.activities||[]).length,n=(cur.activities||[]).filter((_,i)=>done[i]).length,c=$('cnt');if(c)c.textContent=n===t&&t?'All '+t+' done today. Nice work.':n+' of '+t+' done'};
+const ticks=()=>{document.querySelectorAll('#do input').forEach((e,i)=>{e.checked=!!done[i]});count()};
+let q=Promise.resolve();
+let me=null;
+const keep=(id,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('ddn-'+id))||{};localStorage.setItem('ddn-'+id,JSON.stringify(v));return true}catch(e){return v===undefined?{}:false}};
+const save=()=>{const id=cur.date,d={done:{...done}},ok=keep(id,d.done);q=q.then(()=>me?db.doc('data/users/'+me+'/'+id).set(d):Promise.reject()).then(()=>{$('msg').textContent=''},()=>{$('msg').textContent=ok?'':"Your tick wasn't saved. Check your connection and tap it again."})};
+const follow=()=>{if(stop)stop();stop=null;if(!me||!cur)return;const id=cur.date;stop=db.doc('data/users/'+me+'/'+id).onSnapshot(x=>{if(cur.date===id&&x.exists){done={...(x.data().done||{})};keep(id,done);ticks()}},()=>{})};
+const extra=(e,i)=>{let a=el('aside');
+  if(i===0&&e.number){a.style.background='#fef6df';a.append(el('b','',e.number.big),el('p','',e.number.text));return a}
+  if(i===1&&e.quiz){a.style.background='#e6f5f3';const d=el('details'),s=el('summary','',e.quiz.q);s.append(el('span','','Show the answer'));d.append(s,el('p','',e.quiz.a));a.append(el('small','','Quick question'),d);return a}
+  if(i===2&&e.word){a.style.background='#f3f0fb';a.append(el('small','','Word of the day'),el('h2','',e.word.term),el('p','',e.word.text));return a}};
+const show=e=>{
+  const key=JSON.stringify(e);if(key===shown)return;const same=cur&&cur.date===e.date;shown=key;cur=e;if(!same)done=keep(e.date);
+  const S=e.sections||[],late=e.date===eds[0].date&&e.date<local();
+  $('no').textContent='Issue '+(Math.round((day(e.date)-new Date(2026,11,29))/864e5)+1);$('day').value=e.date;$('end').hidden=false;
+  const m=$('main'),nav=$('nav'),cv=$('cover'),x=el('div'),top=S[0]&&S[0].stories[0];
+  m.replaceChildren();nav.replaceChildren();cv.replaceChildren();nav.hidden=false;
+  const link=(id,t)=>{const a=el('a','',t);a.href='#'+id;nav.append(a)};
+  document.querySelector('header').dataset.g='0-0';
+  if(late)x.append(el('p','','Today’s issue isn’t here yet, so this is the latest one.'));
+  if(top){const h=el('h2'),a=el('a','',top.title);a.href='#feature';h.append(a);x.append(h);
+    const ul=el('ul');S.slice(1).forEach((s,i)=>{const t=s.stories[0];if(!t)return;const li=el('li'),a=el('a','',t.title);a.href='#p'+(i+1)+'-0';li.append(a);ul.append(li)});x.append(ul);cv.append(x,pic('0-0'));
+    const f=el('section'),F=e.feature||{},w=el('div',(F.list||[]).length?'two':''),l=el('div'),tx=el('div','text');f.id='feature';f.append(el('p','stand',top.what));
+    (F.paras||[]).forEach(p=>tx.append(el('p','',p)));if(tx.firstChild)l.append(tx);w.append(l);
+    if((F.list||[]).length){const o=el('ol');F.list.forEach(i=>{const li=el('li');li.append(el('b','',i.head),el('span','',i.text));o.append(li)});w.append(o)}
+    f.append(w);const r=el('div');r.style.maxWidth='40em';rest(top,r);f.append(r);m.append(f);link('feature','Cover story')}
+  S.forEach((s,i)=>{
+    const L=s.stories.map((t,j)=>[t,i+'-'+j]).slice(i?0:1);if(!L.length)return;
+    const sec=el('section');sec.id='s'+i;sec.append(el('h2','',s.name));link(sec.id,s.name);
+    let big=i%2?'wi':'po';
+    for(let j=0;j<L.length;){sec.append(story(...L[j++],big));big=big==='po'?'wi':'po';
+      if(L.length-j>=2){const p=el('div','pair');p.append(story(...L[j++],'pr'),story(...L[j++],'pr'));sec.append(p)}}
+    m.append(sec);const a=extra(e,i);if(a)m.append(a)});
+  const A=e.activities||[];if(A.length){const s=el('section'),c=el('p'),ls=el('div','ls');s.id='do';c.id='cnt';s.append(el('h2','',A.length+' small activities'),c,ls);link('do','Activities');
+    A.forEach((t,i)=>{const l=el('label'),b=el('input'),d=el('div');b.type='checkbox';b.id='act'+i;b.onchange=()=>{done[i]=b.checked;count();save()};d.append(el('h3','',t.title),el('p','',t.how),el('small','',t.minutes+' min'));l.append(b,d);ls.append(l)});
+    const p=el('p');p.id='msg';p.setAttribute('role','status');s.append(p);m.append(s);ticks()}
+  paint();
+  if(!same){if(artStop)artStop();artStop=db.doc('art/'+e.date).onSnapshot(x=>{arts[e.date]=(x.exists&&x.data().items)||{};if(cur.date===e.date)paint()},()=>{});follow()}
+};
+$('day').onchange=e=>{show(eds.find(x=>x.date===e.target.value));scrollTo(0,0)};
+const fail=t=>{if(!cur){$('no').textContent='';$('note').textContent=t}};
+(async()=>{
+  const timer=setTimeout(()=>fail('Still loading. If this stays, check your connection and reopen the page.'),10000);
+  try{db=window.claude&&await claude.use('db')}catch(e){}
+  if(!db){clearTimeout(timer);return fail('Sign in to Claude in this browser to read the magazine. A free account is enough.')}
+  claude.use('user').then(u=>u&&u.id()).then(i=>{if(i){me=i;follow()}}).catch(()=>{});
+  db.collection('editions').orderBy('date','desc').limit(60).onSnapshot(s=>{
+    clearTimeout(timer);const was=eds[0]&&eds[0].date;eds=s.docs.map(d=>d.data());
+    if(!eds.length)return fail('No issues yet. The first one arrives by 9 am India time.');
+    const D=$('day');D.replaceChildren(...eds.map(e=>{const o=el('option','',fmt(e.date,{weekday:'long',day:'numeric',month:'long'}));o.value=e.date;return o}));D.hidden=false;
+    show(cur&&cur.date!==was&&eds.find(e=>e.date===cur.date)||eds[0]);
+  },()=>{clearTimeout(timer);fail('The magazine could not load. Check your connection and reopen the page.')});
+})();
+}
+</script></body></html>
